@@ -24,3 +24,4 @@ python3 main.py
 | Abraham| karmapruebas   | neofetch               |
 | oscarholo| oscarholo    | systemctl poweroff     |
 | Daniel | danidoR17      | codex                  |
+| Sergio | sergioferu     | grep                   |
