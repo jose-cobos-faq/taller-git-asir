@@ -21,6 +21,8 @@ python3 main.py
 |--------|----------------|------------------------|
 | Pablo  | pablocargue    | ps                     |
 | Nicolas| Nicko77715     | cd                     |
+| Daniel | daniel.ac      | ls                     |
+
 | Abraham| karmapruebas   | neofetch               |
 | oscarholo| oscarholo    | systemctl poweroff     |
 | Daniel | danidoR17      | codex                  |
