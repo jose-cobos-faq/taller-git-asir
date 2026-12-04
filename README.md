@@ -21,3 +21,4 @@ python3 main.py
 |--------|----------------|------------------------|
 | Pablo  | pablocargue    | ps                     |
 | Nicolas| Nicko77715     | cd                     |
+|Soukaina| ELBEKSOUKAINA  | grep                   |
