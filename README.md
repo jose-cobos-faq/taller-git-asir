@@ -22,6 +22,7 @@ python3 main.py
 | Pablo  | pablocargue    | ps                     |
 | Nicolas| Nicko77715     | cd                     |
 | Daniel | daniel.ac      | ls                     |
+| oscar  | oscarholo      | systemctl poweroff     |
 |Soukaina| ELBEKSOUKAINA  | grep                   |
 | Abraham| karmapruebas   | neofetch               |
 | oscarholo| oscarholo    | systemctl poweroff     |
