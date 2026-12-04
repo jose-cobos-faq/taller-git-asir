@@ -21,4 +21,4 @@ python3 main.py
 |--------|----------------|------------------------|
 | Pablo  | pablocargue    | ps                     |
 | Nicolas| Nicko77715     | cd                     |
-| oscarholo| oscarholo    | systemctl poweroff     |
+| oscar  | oscarholo      | systemctl poweroff     |
