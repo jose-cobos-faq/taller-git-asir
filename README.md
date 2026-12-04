@@ -19,3 +19,4 @@ python3 main.py
 
 | Nombre | Usuario GitHub | Comando Linux favorito |
 |--------|----------------|------------------------|
+| Pablo  | pablocargue    | ps                     |
