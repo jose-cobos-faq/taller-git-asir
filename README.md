@@ -27,3 +27,4 @@ python3 main.py
 | oscarholo| oscarholo    | systemctl poweroff     |
 | Daniel | danidoR17      | codex                  |
 | Sergio | sergioferu     | grep                   |
+| Ale    | xFine09        | shutdown now           |
