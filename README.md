@@ -25,4 +25,8 @@ python3 main.py
 | Abraham| karmapruebas   | neofetch               |
 | oscarholo| oscarholo    | systemctl poweroff     |
 | Daniel | danidoR17      | codex                  |
+<<<<<<< HEAD
 | Sergio | sergioferu     | grep                   |
+=======
+| Ale    | xFine09        | shutdown now           |
+>>>>>>> 39d3b98 (Cambie el readme)
