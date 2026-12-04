@@ -21,6 +21,9 @@ python3 main.py
 |--------|----------------|------------------------|
 | Pablo  | pablocargue    | ps                     |
 | Nicolas| Nicko77715     | cd                     |
+|Soukaina| ELBEKSOUKAINA  | grep                   |
 | Abraham| karmapruebas   | neofetch               |
 | oscarholo| oscarholo    | systemctl poweroff     |
 | Daniel | danidoR17      | codex                  |
+| Sergio | sergioferu     | grep                   |
+| Ale    | xFine09        | shutdown now           |
