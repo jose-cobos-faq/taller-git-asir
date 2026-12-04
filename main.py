@@ -8,7 +8,7 @@ def main():
     for mod in sorted(pkgutil.iter_modules(alumnos.__path__), key=lambda m: m.name):
         try:
             modulo = importlib.import_module(f"alumnos.{mod.name}")
-            modulo.saluda()
+            modulo.saludar()
         except AttributeError:
             print(f"[AVISO] {mod.name}.py no tiene la función saludar()")
         except Exception as e:
